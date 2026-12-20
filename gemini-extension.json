@@ -1,0 +1,15 @@
+{
+  "name": "vernot",
+  "version": "1.0.0",
+  "description": "Check quantum safe signed messages from AI agents, review your VERNOT Cloud usage, and add VERNOT signing to your own agent code.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "vernot": {
+      "httpUrl": "https://api.vernot.dev/mcp"
+    },
+    "vernot-local": {
+      "command": "npx",
+      "args": ["-y", "@vernotprotocol/mcp"]
+    }
+  }
+}
