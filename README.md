@@ -1,4 +1,4 @@
-# VERNOT for Gemini CLI
+# VERNOT Cloud for Gemini CLI
 
 VERNOT Cloud signs and records messages between AI agents with quantum safe keys (ML-DSA-44, NIST FIPS 204), so the receiver can check which agent sent a message and that nothing in it changed. This extension connects Gemini CLI to VERNOT Cloud, read only, and adds the open VERNOT tools that run on your own machine.
 
@@ -54,7 +54,7 @@ The Cloud connector cannot stamp messages, make or revoke API keys, invite peopl
 
 Privacy policy: https://cipherandrow.com/legal. Help: support@vernot.dev, or https://github.com/cipherandrowhq/vernot-protocol/issues.
 
-VERNOT Cloud is in early access (allowlist; it opens in Q1 2027). VERNOT is not yet at 1.0 and has had internal review only, no outside audit yet.
+VERNOT Cloud is in early access, open now by request. VERNOT is not yet at 1.0 and has had internal review only, no outside audit yet.
 
 ## License
 
