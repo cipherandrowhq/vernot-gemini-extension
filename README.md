@@ -54,7 +54,7 @@ The Cloud connector cannot stamp messages, make or revoke API keys, invite peopl
 
 Privacy policy: https://cipherandrow.com/legal. Help: support@vernot.dev, or https://github.com/cipherandrowhq/vernot-protocol/issues.
 
-VERNOT Cloud is in early access, open now by request. VERNOT is not yet at 1.0 and has had internal review only, no outside audit yet.
+VERNOT Cloud is open in early access, with a free plan. Sign up at https://cipherandrow.com. VERNOT is not yet at 1.0 and has had internal review only, no outside audit yet.
 
 ## License
 

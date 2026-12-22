@@ -5,7 +5,8 @@
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "vernot": {
-      "httpUrl": "https://api.vernot.dev/mcp"
+      "url": "https://api.vernot.dev/mcp",
+      "type": "http"
     },
     "vernot-local": {
       "command": "npx",
