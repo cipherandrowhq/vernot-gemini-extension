@@ -1,7 +1,7 @@
 {
   "name": "vernot",
-  "version": "1.0.3",
-  "description": "Check quantum safe signed messages from AI agents, review your VERNOT Cloud usage, and add VERNOT signing to your own agent code.",
+  "version": "1.0.4",
+  "description": "How companies trust each other's AI agents: delegation, limits, approvals and signed receipts. Check signed messages, read your receipts, fleets and usage, and add VERNOT signing to your agent code.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "vernot": {
