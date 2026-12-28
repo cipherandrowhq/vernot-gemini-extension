@@ -1,6 +1,6 @@
 {
   "name": "vernot",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "How companies trust each other's AI agents: delegation, limits, approvals and signed receipts. Check signed messages, read your receipts, fleets and usage, and add VERNOT signing to your agent code.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
